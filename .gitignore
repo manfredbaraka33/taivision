@@ -1,0 +1,46 @@
+# Python
+.env
+.env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# The AI sandbox's separate Python install
+sandbox_python/
+
+# Secrets (the .example file is allowed)
+secrets.env
+*.pem
+*.key
+
+# Data: never commit hospital data
+data/
+jobs/
+media/
+charts/
+*.parquet
+*.sqlite3
+*.sql
+*.dump
+
+# Real files. Only the made-up demo-data folder is allowed.
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.pptx
+!demo-data/**
+
+# React
+node_modules/
+dist/
+
+# Editor and system files
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
