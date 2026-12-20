@@ -10,7 +10,7 @@ __pycache__/
 # The AI sandbox's separate Python install
 sandbox_python/
 
-# Secrets (the .example file is allowed)
+# Secrets
 secrets.env
 *.pem
 *.key
